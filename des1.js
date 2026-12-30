@@ -609,7 +609,7 @@ const specialUsers = [
     cls: "SMT",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
      },
-]    {
+    {
     name: "mera",
     deco: "َMeera",
     cls: "mera",
