@@ -452,7 +452,7 @@ $("style").last().append(`
   margin-bottom: 3px !important;
   margin-top: 2px !important;
   border-radius: 0 4px 0 4px;
-  background-image: url(https://i.postimg.cc/6pGgLWDk/Gemini-Generated-Image-bca6df73da6141af.jpg);
+  background-image: url(https://i.postimg.cc/PtmF92d1/skrr.png);
   background-size: 100%;
   border: 1px solid #fff;
 }
