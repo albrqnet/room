@@ -367,7 +367,7 @@ $("style").last().append(`
 }
 
    
-#users .uzr.9mt {
+#users .uzr.nmt {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 3px #000;
     margin-bottom: 3px !important;
     margin-top: 2px !important;
@@ -376,21 +376,21 @@ $("style").last().append(`
     background-image: url(https://i.postimg.cc/xCWqvYpn/ftat-bnfsjyt-halmt-mʿ-frashat.png);
     background-size: 100%;
   }
-  #users .uzr.9mt img.co {
+  #users .uzr.nmt img.co {
     width: 0px !important;
     height: 0px !important;
     margin-right: 1px;
   }
-  #users .uzr.9mt span.uhash {
+  #users .uzr.nmt span.uhash {
     -webkit-text-fill-color: #fff0;
     width: 0px !important;
     height: 0px !important;
     margin-right: 1px;
   }
-  #users .uzr.9mt img.u-ico {
+  #users .uzr.nmt img.u-ico {
     margin-left: 5px;
   }
-  #users .uzr.9mt img.ustat {
+  #users .uzr.nmt img.ustat {
   width: 13px !important;
   height: 13px !important;
   min-height: 0% !important;
@@ -402,7 +402,7 @@ $("style").last().append(`
   box-shadow: 0 0 3px rgb(0, 0, 0), inset 0 0 4px rgb(0, 0, 0), 0 0 0 #000;
 }
 
-  #users .uzr.9mt .fitimg.u-pic {
+  #users .uzr.nmt .fitimg.u-pic {
   border-radius: 100px !important;
   margin-top: 3px;
   height: 0 !important;
@@ -415,7 +415,7 @@ $("style").last().append(`
   box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 5px #dfdfdf;
 }
 
-  #users .uzr.9mt .u-msg {
+  #users .uzr.nmt .u-msg {
    -webkit-background-clip: text;
     font-size: 93% !important;
     -webkit-text-fill-color: #0000;
@@ -426,10 +426,10 @@ $("style").last().append(`
     background-size: cover;
     margin-top: 7px !important;
   }
-  #users .uzr.9mt .d-flex.fl {
+  #users .uzr.nmt .d-flex.fl {
     padding-right: 0px !important;
   }
-  #users .uzr.9mt .u-topic {
+  #users .uzr.nmt .u-topic {
   margin-left: 5px;
   -webkit-background-clip: text;
   -webkit-text-fill-color: #0000;
@@ -781,9 +781,9 @@ const specialUsers = [
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
-   name: "S9mt",
+   name: "Snmt",
     deco: "صمَـت",
-    cls: "9mt",
+    cls: "nmt",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
