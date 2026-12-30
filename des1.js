@@ -136,8 +136,7 @@ $("style").last().append(`
     margin-left: 200px;
     -webkit-text-fill-color: #0000;
   }
-  #users .uzr.shrrarh .itarr_shrrarh,
-#users .uzr.shrrarh .itarr_Sshrrarh {
+  #users .uzr.shrrarh .itarr_Sshrrarh {
   width: 85px;
   height: 85px;
   margin-top: -19px;
