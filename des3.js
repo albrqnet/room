@@ -366,7 +366,88 @@ $("style").last().append(`
   margin-left: -42px;
 }
 
-   #users .uzr.skrrh {
+   
+
+
+ #users .uzr.shmrih {
+   box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #00a07f;
+    margin-bottom: 3px !important;
+    margin-top: 2px !important;
+    border-radius: 0;
+    border: 1px solid #fff;
+    background-image: url(https://i.postimg.cc/VkpjGyhz/Gemini-Generated-Image-699f90b576515eb5.jpg);
+    background-size: 100%;
+  }
+
+  #users .uzr.shmrih img.co {
+    width: 0px !important;
+    height: 0px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.shmrih span.uhash {
+    -webkit-text-fill-color: #fff0;
+    width: 0px !important;
+    height: 0px !important;
+    margin-right: 0;
+  }
+
+  #users .uzr.shmrih img.u-ico {
+    margin-left: 5px;
+  }
+  #users .uzr.shmrih img.ustat {
+  width: 13px !important;
+  height: 13px !important;
+  min-height: 0% !important;
+  z-index: 999999;
+  border-radius: 0 5px 0 5px;
+  margin-left: 1px;
+  margin-right: -10px;
+  margin-top: 1px;
+  border: 1px solid #fff;
+  box-shadow: 0 0 3px rgb(0, 0, 0), inset 0 0 4px rgb(0, 0, 0), 0 0 0 #000;
+}
+
+
+  #users .uzr.shmrih .fitimg.u-pic {
+  z-index: 0 !important;
+  height: 52px !important;
+  margin-bottom: 7px !important;
+  margin-top: 6px !important;
+  border-radius: 4px;
+  margin-left: 0;
+  padding: 25px !important;
+  border: 1px solid #fbfcfc;
+  box-shadow: 0 0 3px rgb(0 0 0), inset 0 0 4px rgb(0 0 0), 0 0 0 #000;
+}
+
+  #users .uzr.shmrih .u-msg {
+   -webkit-background-clip: text;
+    font-size: 93% !important;
+    -webkit-text-fill-color: #0000;
+    background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
+    padding: 0px !important;
+    margin-bottom: 7px !important;
+    margin-left: 2px;
+    background-size: cover;
+    margin-top: 7px !important;
+  }
+  #users .uzr.shmrih .d-flex.fl {
+    padding-right: 0px !important;
+  }
+  #users .uzr.shmrih .u-topic {
+    margin-left: 200px;
+    -webkit-text-fill-color: #0000;
+  }
+  #users .uzr.shmrih .itarr_Sshmrih {
+  width: 85px;
+  height: 85px;
+  margin-top: -19px;
+  margin-left: -18px;
+  cursor: pointer;
+}
+ 
+ 
+  #users .uzr.skrrh {
     box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 2px #f733b6;
   margin-bottom: 3px !important;
   margin-top: 2px !important;
@@ -375,9 +456,6 @@ $("style").last().append(`
   background-size: 100%;
   border: 1px solid #fff;
 }
-
-
-
 
   #users .uzr.skrrh img.co {
   content: url("https://i.postimg.cc/D0HJM08k/SA23.png") !important;
@@ -626,6 +704,12 @@ const specialUsers = [
     deco: "َQlop | شَراره",
     cls: "shrrarh",
     icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
+  },
+  {
+     name: "Sshmrih",
+    deco: "شمـَريَـة",
+    cls: "shmrih",
+    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
 
