@@ -367,6 +367,75 @@ $("style").last().append(`
 }
 
    
+#users .uzr.9mt {
+    box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 3px #000;
+    margin-bottom: 3px !important;
+    margin-top: 2px !important;
+    border-radius: 0 10px 0 10px;
+    border: 1px solid #fff;
+    background-image: url(https://i.postimg.cc/xCWqvYpn/ftat-bnfsjyt-halmt-mʿ-frashat.png);
+    background-size: 100%;
+  }
+  #users .uzr.9mt img.co {
+    width: 0px !important;
+    height: 0px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.9mt span.uhash {
+    -webkit-text-fill-color: #fff0;
+    width: 0px !important;
+    height: 0px !important;
+    margin-right: 1px;
+  }
+  #users .uzr.9mt img.u-ico {
+    margin-left: 5px;
+  }
+  #users .uzr.9mt img.ustat {
+  width: 13px !important;
+  height: 13px !important;
+  min-height: 0% !important;
+  z-index: 999999;
+  border-radius: 0 4px 0 4px;
+  margin-left: 1px;
+  margin-top: 1px;
+  border: 1px solid #fff;
+  box-shadow: 0 0 3px rgb(0, 0, 0), inset 0 0 4px rgb(0, 0, 0), 0 0 0 #000;
+}
+
+  #users .uzr.9mt .fitimg.u-pic {
+  border-radius: 100px !important;
+  margin-top: 3px;
+  height: 0 !important;
+  margin-left: 0 !important;
+  z-index: 0 !important;
+  margin-bottom: 26px !important;
+  padding: 0 !important;
+  display: none;
+  border: 2px solid #000;
+  box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 5px #dfdfdf;
+}
+
+  #users .uzr.9mt .u-msg {
+   -webkit-background-clip: text;
+    font-size: 93% !important;
+    -webkit-text-fill-color: #0000;
+    background-image: url(https://i.postimg.cc/W3vXRkSQ/171571547944381.gif);
+    padding: 0px !important;
+    margin-bottom: 7px !important;
+    margin-left: 2px;
+    background-size: cover;
+    margin-top: 7px !important;
+  }
+  #users .uzr.9mt .d-flex.fl {
+    padding-right: 0px !important;
+  }
+  #users .uzr.9mt .u-topic {
+  margin-left: 5px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0000;
+  background-image: url(https://i.postimg.cc/fyJxwrcW/1722545373831.gif);
+  background-size: cover;
+}
 
 
  #users .uzr.shmrih {
@@ -695,7 +764,7 @@ const specialUsers = [
   },
   {
     name: "Sskrrh",
-    deco: "َ‏سـوُكـر",
+    deco: "سوُكر",
     cls: "skrrh",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
@@ -709,6 +778,12 @@ const specialUsers = [
      name: "Sshmrih",
     deco: "شمـَريَـة",
     cls: "shmrih",
+    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
+  },
+  {
+   name: "S9mt",
+    deco: "صمَـت",
+    cls: "9mt",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
