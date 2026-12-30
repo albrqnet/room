@@ -136,14 +136,14 @@ $("style").last().append(`
     margin-left: 200px;
     -webkit-text-fill-color: #0000;
   }
-  #users .uzr.shrrarh .itarr_Sshrrarh {
-    width: 85px;
-    height: 85px;
-    margin-top: -19px;
-    cursor: pointer;
-    margin-left: -18px;
-
-  }
+  #users .uzr.shrrarh .itarr_shrrarh,
+#users .uzr.shrrarh .itarr_Sshrrarh {
+  width: 85px;
+  height: 85px;
+  margin-top: -19px;
+  margin-left: -18px;
+  cursor: pointer;
+}
 
   #users .uzr.ahkh {
     box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 3px #000;
