@@ -617,7 +617,7 @@ const specialUsers = [
   },
   {
     name: "Sskrrh",
-    deco: "' ‏سـوُكـر",
+    deco: "َ‏سـوُكـر",
     cls: "skrrh",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
