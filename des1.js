@@ -366,7 +366,86 @@ $("style").last().append(`
   margin-left: -42px;
 }
 
- 
+   #users .uzr.skrrh {
+    box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 2px #f733b6;
+  margin-bottom: 3px !important;
+  margin-top: 2px !important;
+  border-radius: 0 4px 0 4px;
+  background-image: url(https://i.postimg.cc/6pGgLWDk/Gemini-Generated-Image-bca6df73da6141af.jpg);
+  background-size: 100%;
+  border: 1px solid #fff;
+}
+
+
+
+
+  #users .uzr.skrrh img.co {
+  content: url("https://i.postimg.cc/D0HJM08k/SA23.png") !important;
+  background-size: 100%;
+  margin-right: 0;
+  width: 22px !important;
+  height: 22px !important;
+  margin-top: 0 !important;
+}
+
+
+  #users .uzr.skrrh span.uhash {
+  margin-left: 3.2px !important;
+}
+
+  #users .uzr.skrrh img.u-ico  {
+  margin-left: 1px;
+}
+
+  #users .uzr.skrrh img.ustat  {
+  width: 13px !important;
+  height: 13px !important;
+  min-height: 0% !important;
+  z-index: 999999;
+  border-radius: 0 5px 0 5px;
+  margin-left: 1px;
+  margin-right: -10px;
+  margin-top: 1px;
+  border: 1px solid #fff;
+  box-shadow: 0 0 3px rgb(0, 0, 0), inset 0 0 4px rgb(0, 0, 0), 0 0 0 #000;
+}
+
+  #users .uzr.skrrh .fitimg.u-pic{
+  border: 1px solid #fff;
+  box-shadow: inset 0 0 0 rgba(0, 0, 0, .08), 0 0 4px #f733b6;
+  margin-bottom: 2px !important;
+  height: 58px !important;
+  border-radius: 0 8px 0 8px;
+  margin-top: 2px !important;
+}
+
+
+  #users .uzr.skrrh .u-msg {
+    margin-right: 20px;
+  color: #000 !important;
+  text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white !important;
+}
+
+  }
+  #users .uzr.skrrh .d-flex.fl {
+    padding-right: 0px !important;
+  }
+  #users .uzr.skrrh .u-topic {
+  margin-left: 5px;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: #0000;
+  background-image: url(https://i.postimg.cc/fyJxwrcW/1722545373831.gif);
+  background-size: cover;
+}
+
+  #users .uzr.skrrh .itarr_Sskrrh {
+  width: 85px;
+  height: 85px;
+  margin-top: -19px;
+  margin-left: -18px;
+  cursor: pointer;
+}
+
   #users .uzr.Shbl {
     box-shadow: inset 0 0 0 rgb(0 0 0 / .08), 0 0 2px #000;
     margin-bottom: 3px !important;
@@ -530,10 +609,16 @@ const specialUsers = [
     cls: "SMT",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
      },
-  {
+]    {
     name: "mera",
     deco: "َMeera",
     cls: "mera",
+    icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
+  },
+  {
+    name: "Sskrrh",
+    deco: "' ‏سوُكر",
+    cls: "skrrh",
     icon: "https://i.postimg.cc/13DqkYTh/168141949862121.png"
   },
   {
@@ -543,6 +628,7 @@ const specialUsers = [
     icon: "https://i.postimg.cc/j2kHjwQ7/175607860400631.gif"
   },
   {
+
     name: "ahkh",
     deco: "عاشـَقـة",
     cls: "ahkh",
